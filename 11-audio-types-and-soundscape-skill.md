@@ -1,6 +1,6 @@
 ---
 name: audio-types-and-soundscape
- description: Identify, plan, and balance all audio elements in a film or video soundtrack.
+description: Identify, plan, and balance all audio elements in a film or video soundtrack.
 ---
 
 # Audio Types & Soundscape Skill
