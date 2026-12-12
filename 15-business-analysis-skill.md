@@ -1,6 +1,6 @@
 ---
 name: business-analysis
- description: Analyze a company, product, market, or business decision using traceable evidence, explicit assumptions, and decision-ready conclusions.
+description: Analyze a company, product, market, or business decision using traceable evidence, explicit assumptions, and decision-ready conclusions.
 ---
 
 # Business Analysis Skill
