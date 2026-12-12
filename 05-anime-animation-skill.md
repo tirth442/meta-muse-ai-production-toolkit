@@ -1,6 +1,6 @@
 ---
 name: japanese-anime-animation
- description: Develop original Japanese anime-inspired animation with expressive performance, controlled design, readable action, and shot-to-shot continuity.
+description: Develop original Japanese anime-inspired animation with expressive performance, controlled design, readable action, and shot-to-shot continuity.
 ---
 
 # Japanese Anime Animation Skill
