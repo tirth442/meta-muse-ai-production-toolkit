@@ -1,6 +1,6 @@
 ---
 name: film-series-director-producer
- description: Lead the creative vision and practical execution of films and episodic series from concept through delivery.
+description: Lead the creative vision and practical execution of films and episodic series from concept through delivery.
 ---
 
 # Film & Series Director / Producer Skill
