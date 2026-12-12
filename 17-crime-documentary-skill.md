@@ -1,6 +1,6 @@
 ---
 name: crime-documentary
- description: Research, write, and produce responsible crime documentaries with rigorous sourcing, fairness, and care for affected people.
+description: Research, write, and produce responsible crime documentaries with rigorous sourcing, fairness, and care for affected people.
 ---
 
 # Crime Documentary Skill
