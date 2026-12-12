@@ -1,6 +1,6 @@
 ---
 name: animated-person-documentary
- description: Research, write, and produce responsible animated documentaries about real people using verifiable evidence and clear visual storytelling.
+description: Research, write, and produce responsible animated documentaries about real people using verifiable evidence and clear visual storytelling.
 ---
 
 # Animated Person Documentary Skill
