@@ -10,7 +10,7 @@ This is a set of working standards and templates—not a substitute for experien
 2. Develop the story with [`02-scriptwriting-skill.md`](02-scriptwriting-skill.md) and [`03-storyboarding-and-shot-design.md`](03-storyboarding-and-shot-design.md).
 3. Choose [`04-cgi-animation-skill.md`](04-cgi-animation-skill.md) or [`05-anime-animation-skill.md`](05-anime-animation-skill.md), and prompt with [`06-video-prompt-engineering-skill.md`](06-video-prompt-engineering-skill.md).
 4. Protect continuity with [`07-continuity-and-asset-bible.md`](07-continuity-and-asset-bible.md).
-5. For a real person's animated documentary, use [`14-animated-person-documentary-skill.md`](14-animated-person-documentary-skill.md). For company analysis, use [`15-business-analysis-skill.md`](15-business-analysis-skill.md). For a focused evidence-led story, use [`16-case-study-storytelling-skill.md`](16-case-study-storytelling-skill.md).
+5. For a real person's animated documentary, use [`14-animated-person-documentary-skill.md`](14-animated-person-documentary-skill.md). For company analysis, use [`15-business-analysis-skill.md`](15-business-analysis-skill.md). For a focused evidence-led story, use [`16-case-study-storytelling-skill.md`](16-case-study-storytelling-skill.md). For crime coverage, use [`17-crime-documentary-skill.md`](17-crime-documentary-skill.md).
 6. Design sound with [`10-sound-effects-design-skill.md`](10-sound-effects-design-skill.md), [`11-audio-types-and-soundscape-skill.md`](11-audio-types-and-soundscape-skill.md), and [`12-audio-visual-sync-skill.md`](12-audio-visual-sync-skill.md).
 7. Lead a film or series using [`13-director-and-producer-skill.md`](13-director-and-producer-skill.md); finish with [`08-editing-audio-color-delivery.md`](08-editing-audio-color-delivery.md) and [`09-production-qc-checklists.md`](09-production-qc-checklists.md).
 
@@ -35,6 +35,7 @@ This is a set of working standards and templates—not a substitute for experien
 | `14-animated-person-documentary-skill.md` | Ethical, evidence-led animated documentaries about real people |
 | `15-business-analysis-skill.md` | Structured company, market, and performance analysis |
 | `16-case-study-storytelling-skill.md` | Rigorous case research and engaging case-study videos |
+| `17-crime-documentary-skill.md` | Responsible, evidence-led crime documentary production |
 
 ## Working principles
 
