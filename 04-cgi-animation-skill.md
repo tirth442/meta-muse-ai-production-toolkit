@@ -1,6 +1,6 @@
 ---
 name: 3d-cgi-animation
- description: Plan and direct polished 3D CGI video production with coherent assets, animation, lighting, camera, rendering, and compositing.
+description: Plan and direct polished 3D CGI video production with coherent assets, animation, lighting, camera, rendering, and compositing.
 ---
 
 # 3D CGI Animation Skill
