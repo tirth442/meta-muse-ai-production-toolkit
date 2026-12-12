@@ -1,6 +1,6 @@
 ---
 name: audio-visual-sync
- description: Time dialogue, Foley, sound effects, music, and animation to picture with clear frame-accurate intent.
+description: Time dialogue, Foley, sound effects, music, and animation to picture with clear frame-accurate intent.
 ---
 
 # Audio–Visual Synchronization Skill
