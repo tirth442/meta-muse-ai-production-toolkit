@@ -1,6 +1,6 @@
 ---
 name: case-study-storytelling
- description: Turn a real project, organization, or business outcome into a compelling case study grounded in verifiable evidence and fair attribution.
+description: Turn a real project, organization, or business outcome into a compelling case study grounded in verifiable evidence and fair attribution.
 ---
 
 # Case Study Storytelling Skill
