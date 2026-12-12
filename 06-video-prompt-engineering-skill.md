@@ -1,6 +1,6 @@
 ---
 name: video-prompt-engineering
- description: Write, test, and version precise model-neutral video prompts that translate approved shot intent into controllable visual output.
+description: Write, test, and version precise model-neutral video prompts that translate approved shot intent into controllable visual output.
 ---
 
 # Video Prompt Engineering Skill
