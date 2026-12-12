@@ -1,6 +1,6 @@
 ---
 name: video-scriptwriting
- description: Develop concise, producible video scripts with a strong hook, clear story beats, and timed visual/audio direction.
+description: Develop concise, producible video scripts with a strong hook, clear story beats, and timed visual/audio direction.
 ---
 
 # Scriptwriting Skill
