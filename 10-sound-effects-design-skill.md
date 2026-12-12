@@ -1,6 +1,6 @@
 ---
 name: sound-effects-design
- description: Design, edit, and mix story-driven sound effects and Foley for films, series, animation, games, and short videos.
+description: Design, edit, and mix story-driven sound effects and Foley for films, series, animation, games, and short videos.
 ---
 
 # Sound Effects Design Skill
